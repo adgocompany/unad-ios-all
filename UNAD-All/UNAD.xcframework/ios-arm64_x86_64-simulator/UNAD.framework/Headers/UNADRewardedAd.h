@@ -35,6 +35,13 @@ NS_ASSUME_NONNULL_BEGIN
 
 
 - (instancetype)initWithUnitID:(NSString *)unitID;
+
+//请在 loadAd 前设置用户 ID，传 nil 或空字符串可清除。
+- (void)setUserId:(nullable NSString *)userId;
+
+//请在 loadAd 前设置激励回调透传字符串，传 nil 或空字符串可清除。
+- (void)setUserCustomData:(nullable NSString *)userCustomData;
+
 /**
  加载广告
  */

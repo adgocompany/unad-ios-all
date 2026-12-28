@@ -38,7 +38,7 @@ NS_ASSUME_NONNULL_BEGIN
 
 //当前版本号
 
-#define UNAD_SDK_VERSION  @"2.9.24"
+#define UNAD_SDK_VERSION  @"2.9.25"
 
 
 //测试应用ID
@@ -97,7 +97,7 @@ typedef NS_ENUM(NSInteger,UNADArea) {
 //判断SDK是否已经初始化
 + (BOOL)isSDKInited;
 
-//设置区域
+// All 版请在首次初始化前设置区域，默认国内。聚合域名在本进程内不可切换。
 +(void)setArea:(UNADArea)area;
 +(UNADArea)getArea;
 

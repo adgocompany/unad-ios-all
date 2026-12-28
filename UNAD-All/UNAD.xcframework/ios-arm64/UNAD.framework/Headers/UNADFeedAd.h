@@ -101,7 +101,7 @@ NS_ASSUME_NONNULL_BEGIN
 
 @property (nonatomic, readonly) NSString *unitId;
 
-/**海外显示关闭按钮*/
+/**是否在支持的广告源上显示 UNAD 自定义关闭按钮，默认 NO。关闭时通过 feedAdViewClosed: 通知宿主移除广告视图。*/
 @property (nonatomic, assign) BOOL needCloseButton;
 
 /**
